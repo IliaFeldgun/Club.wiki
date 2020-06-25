@@ -1,3 +1,3 @@
 Welcome to the Club wiki!
 
-Game updates data flow
+[Client subscription to updates](Client-Subscription)
